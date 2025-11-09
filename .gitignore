@@ -1,1 +1,9 @@
 AiExam/venv/
+AiExam/venv/
+__pycache__/
+*.so
+*.pyc
+*.pkl
+*.h5
+*.tflite
+*.onnx
